@@ -53,7 +53,7 @@ if characters is not None:
 
 - `progress_changed` = 观看状态或已看集数 (`ep_status`) 变了, 只有它成立 (或本地还没有 last_update) 才把 `updated_at` 写进 last_update.
 - 原来用 `updated_at` 是否变化当 `user_changed` 去触发完整刷新; last_update 不再随 updated_at 走之后, 这个比较会永远不等, 所以改成按字段比: 进度 / comment / tags 任一变化.
-- 已经被 11-06 同步冲掉的时间戳回不来 (bgm 收藏只给最后一次 updated_at), 之后再看一集那部就会回到正确位置.
+- 已经被 11-06 同步冲掉的时间戳 bgm 那边回不来, 2026-11-29 用 git 历史快照找回 (见 anime-last-update-repair).
 
 ## Consequences
 
