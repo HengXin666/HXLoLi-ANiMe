@@ -239953,10 +239953,10 @@
                 },
                 {
                     "id": 1745573,
-                    "name": "",
+                    "name": "私の剣が真っ赤に燃えるぅ！魔力を喰らえと轟き唸るうぅぅ！ばああっくええんんんん！！ボウッ！斬竜閃！！！",
                     "name_cn": "",
                     "air_date": "2026-12-08",
-                    "desc": "",
+                    "desc": "「私、もっと良い人間になりたい」 ミラベルとマーガレットが合流し、 ついにパーティーメンバーが揃った「青の水晶」一行。 レインたちはクエストの依頼主がいる南の十字村にて、 先に到着していた王選冒険者・マルチナと出会う。 マルチナは名門・ジーラ家出身のA級冒険者。 マルチナも「青の水晶」に過去所属していたと知り、 すぐに打ち解ける一同だったが平和な時間も束の間、 村はサイクロプスに襲撃される。 サイクロプスとの戦いの中で、暗殺の記憶がフラッシュバックし 上手く動けないミラベルは、窮地に陥ったところをマーガレットに救われる。 一方、リリィはマルチナのとある秘密に気付いて――！？",
                     "duration_seconds": 1420,
                     "ep": 10,
                     "sort": 10,
@@ -242782,7 +242782,7 @@
                     "id": 1738568,
                     "name": "女貞木小路楓",
                     "name_cn": "女贞木小路枫",
-                    "air_date": "2026-12-11",
+                    "air_date": "2026-12-18",
                     "desc": "",
                     "duration_seconds": 1420,
                     "ep": 10,
@@ -242794,7 +242794,7 @@
                     "id": 1738569,
                     "name": "",
                     "name_cn": "",
-                    "air_date": "2026-12-18",
+                    "air_date": "2026-12-25",
                     "desc": "",
                     "duration_seconds": 1420,
                     "ep": 11,
@@ -242806,7 +242806,7 @@
                     "id": 1738570,
                     "name": "",
                     "name_cn": "",
-                    "air_date": "2026-12-25",
+                    "air_date": "2027-01-01",
                     "desc": "",
                     "duration_seconds": 1420,
                     "ep": 12,
@@ -244851,6 +244851,53 @@
                     "__dataclass__": "Character"
                 },
                 {
+                    "id": 160283,
+                    "name": "近衛比古巳",
+                    "relation": "配角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/0c/9e/160283_crt_0I02h.jpg",
+                    "actor_ids": [
+                        13225
+                    ],
+                    "name_cn": "近卫比古巳",
+                    "summary": "照井家の家政婦。",
+                    "birth_year": null,
+                    "birth_month": 8,
+                    "birth_day": 31,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "近卫比古巳",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "性别",
+                            "value": "女",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "8月31日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "AB",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "169cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "57.7kg",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
                     "id": 160284,
                     "name": "石竹和希",
                     "relation": "客串",
@@ -245316,6 +245363,138 @@
                         }
                     ],
                     "__dataclass__": "Character"
+                },
+                {
+                    "id": 229621,
+                    "name": "鬼井桃",
+                    "relation": "配角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/e4/f8/229621_crt_e52MC.jpg",
+                    "actor_ids": [
+                        4899
+                    ],
+                    "name_cn": "鬼井桃",
+                    "summary": "",
+                    "birth_year": null,
+                    "birth_month": 12,
+                    "birth_day": 21,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "鬼井桃",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "性别",
+                            "value": "女",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "12月21日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "A",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "156.3cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "51.2kg",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
+                    "id": 229635,
+                    "name": "陸奥いろは",
+                    "relation": "配角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/86/3c/229635_crt_6Az00.jpg",
+                    "actor_ids": [],
+                    "name_cn": "",
+                    "summary": "",
+                    "birth_year": null,
+                    "birth_month": 4,
+                    "birth_day": 30,
+                    "tags": [
+                        {
+                            "key": "性别",
+                            "value": "女",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "4月30日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "B",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "141cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "42.33kg",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
+                    "id": 229636,
+                    "name": "陸奥茂明",
+                    "relation": "配角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/3e/87/229636_crt_UcDdu.jpg",
+                    "actor_ids": [],
+                    "name_cn": "陆奥茂明",
+                    "summary": "",
+                    "birth_year": null,
+                    "birth_month": 12,
+                    "birth_day": 29,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "陆奥茂明",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "性别",
+                            "value": "男",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "12月29日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "A",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "167cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "64.2kg",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
                 }
             ],
             "relations": [
@@ -245458,7 +245637,7 @@
                     "name": "こまろと動物園／ありすいんノーブラんど",
                     "name_cn": "驹絽与动物园／有栖上空游仙境",
                     "air_date": "2026-12-05",
-                    "desc": "母親のミスでノーブラ登校することになってしまった有栖。\r\nしかも運悪く、たんに弱みを握られた！\r\nそこで要求されたのは――まさかの「○○当てゲーム」！？\r\n\r\nSTAFF\r\n脚本：横谷 昌宏\r\n絵コンテ：森本 育郎\r\n演出：池端 隆史\r\n総作画監督：今村 亮\r\n総作画監督補佐：こなみんぐ、沖 浅利、莫 育荣、林宇、雷(Studio MAGICPOT)、橋爪 伸弥(十返舎)\r\n作画監督：岩崎 たいすけ、水上 ろんど、木下惠、Jo Hiroshi、Asakawa、早坂 皐月、Ani、福島 達也、小泉、石夏萤、湯藤 梲、ri-el、agurakugaki、杨沛源(OldFriend studio)、早秋(OldFriend studio)、mockingbird(Studio MAGICPOT)、高銘陽(所沢映画)、王 欣(所沢映画)、陳 科陽(所沢映画) 、虫几(广州纸鸮动画)",
+                    "desc": "从平冢老师那拿到动物园门票的水之江梅，找了驹絽一同去动物园玩，是否能平安顺利呢?\r\n照井家中的管家将校服以外的衣服都洗了，少了内衣的有栖该怎么办——！？\r\n\r\n母親のミスでノーブラ登校することになってしまった有栖。\r\nしかも運悪く、たんに弱みを握られた！\r\nそこで要求されたのは――まさかの「○○当てゲーム」！？\r\n\r\nSTAFF\r\n脚本：横谷 昌宏\r\n絵コンテ：森本 育郎\r\n演出：池端 隆史\r\n総作画監督：今村 亮\r\n総作画監督補佐：こなみんぐ、沖 浅利、莫 育荣、林宇、雷(Studio MAGICPOT)、橋爪 伸弥(十返舎)\r\n作画監督：岩崎 たいすけ、水上 ろんど、木下惠、Jo Hiroshi、Asakawa、早坂 皐月、Ani、福島 達也、小泉、石夏萤、湯藤 梲、ri-el、agurakugaki、杨沛源(OldFriend studio)、早秋(OldFriend studio)、mockingbird(Studio MAGICPOT)、高銘陽(所沢映画)、王 欣(所沢映画)、陳 科陽(所沢映画) 、虫几(广州纸鸮动画)",
                     "duration_seconds": 1420,
                     "ep": 9,
                     "sort": 9,
@@ -245467,8 +245646,8 @@
                 },
                 {
                     "id": 1738544,
-                    "name": "",
-                    "name_cn": "",
+                    "name": "こまろとラーメン／こまろの初バイト／寿子のホンネ",
+                    "name_cn": "驹絽与拉麵／驹絽的初次打工／寿子的真心话",
                     "air_date": "2026-12-12",
                     "desc": "",
                     "duration_seconds": 1420,
@@ -246830,7 +247009,7 @@
             "name": "劇場版 ご注文はうさぎですか？ ～We Are Family!～",
             "name_cn": "剧场版 请问您今天要来点兔子吗？ ～我们是家人～",
             "short_summary": "",
-            "score": 8.4,
+            "score": 8.5,
             "image_url": "https://lain.bgm.tv/pic/cover/l/ea/1e/540641_sjg4Z.jpg",
             "eps": 0,
             "date": null,
