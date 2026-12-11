@@ -239148,7 +239148,7 @@
             "name": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
             "name_cn": "被放逐的作弊赋予魔术师享受随心所欲的第二人生。",
             "short_summary": "赋予魔术师雷恩突然被公会逐出。他非但没有绝望，反而收回以往施加在同伴装备上的大量强化点数，以冒险者身份开启新生活。聚集在他身边的，尽是身负重创的异类：心灵封闭的天才、失去亲人的战士，自幼被培育成杀手的暗杀者。雷恩都温柔地接纳了他们的过去与伤",
-            "score": 6,
+            "score": 5.9,
             "image_url": "https://lain.bgm.tv/pic/cover/l/af/3a/625799_ycox6.jpg",
             "eps": 12,
             "date": "2026-10-06",
@@ -279836,10 +279836,10 @@
             "short_summary": "世界一の暗殺者が、暗殺貴族の長男に転生した。\r\n異世界で生まれ変わる条件として、彼が女神から請け負ったミッションは只一つ。\r\n\r\n【人類に厄災をもたらすと予言された《勇者》を殺すこと】\r\n\r\nそれこそが世界最高の暗殺者が、新たな人生で果たす",
             "score": 6.3,
             "image_url": "https://lain.bgm.tv/pic/cover/l/0a/9d/456077_H444b.jpg",
-            "eps": 0,
+            "eps": 12,
             "date": null,
             "summary": "世界一の暗殺者が、暗殺貴族の長男に転生した。\r\n異世界で生まれ変わる条件として、彼が女神から請け負ったミッションは只一つ。\r\n\r\n【人類に厄災をもたらすと予言された《勇者》を殺すこと】\r\n\r\nそれこそが世界最高の暗殺者が、新たな人生で果たすべき使命であった。\r\n現代であらゆる暗殺を可能にした幅広い知識と経験、\r\nそして異世界最強と謳われた暗殺者一族の秘術と魔法。\r\nそのすべてが相乗効果をうみ、\r\n彼は史上並び立つものがいない暗殺者へと成長していく――。\r\n\r\n「面白い、まさか生まれ変わってもまた暗殺することになるとはね」\r\n\r\n転生した\"伝説の暗殺者\"が更なる高みへと駆け上がる!\r\n限界突破のアサシンズ・ファンタジー!!",
-            "total_episodes": 0,
+            "total_episodes": 12,
             "characters": [
                 {
                     "id": 98084,
@@ -280014,7 +280014,152 @@
                     "__dataclass__": "Relation"
                 }
             ],
-            "episodes": [],
+            "episodes": [
+                {
+                    "id": 1792335,
+                    "name": "",
+                    "name_cn": "",
+                    "air_date": "",
+                    "desc": "",
+                    "duration_seconds": 0,
+                    "ep": 1,
+                    "sort": 13,
+                    "type": 0,
+                    "__dataclass__": "Episode"
+                },
+                {
+                    "id": 1792336,
+                    "name": "",
+                    "name_cn": "",
+                    "air_date": "",
+                    "desc": "",
+                    "duration_seconds": 0,
+                    "ep": 2,
+                    "sort": 14,
+                    "type": 0,
+                    "__dataclass__": "Episode"
+                },
+                {
+                    "id": 1792337,
+                    "name": "",
+                    "name_cn": "",
+                    "air_date": "",
+                    "desc": "",
+                    "duration_seconds": 0,
+                    "ep": 3,
+                    "sort": 15,
+                    "type": 0,
+                    "__dataclass__": "Episode"
+                },
+                {
+                    "id": 1792338,
+                    "name": "",
+                    "name_cn": "",
+                    "air_date": "",
+                    "desc": "",
+                    "duration_seconds": 0,
+                    "ep": 4,
+                    "sort": 16,
+                    "type": 0,
+                    "__dataclass__": "Episode"
+                },
+                {
+                    "id": 1792339,
+                    "name": "",
+                    "name_cn": "",
+                    "air_date": "",
+                    "desc": "",
+                    "duration_seconds": 0,
+                    "ep": 5,
+                    "sort": 17,
+                    "type": 0,
+                    "__dataclass__": "Episode"
+                },
+                {
+                    "id": 1792340,
+                    "name": "",
+                    "name_cn": "",
+                    "air_date": "",
+                    "desc": "",
+                    "duration_seconds": 0,
+                    "ep": 6,
+                    "sort": 18,
+                    "type": 0,
+                    "__dataclass__": "Episode"
+                },
+                {
+                    "id": 1792341,
+                    "name": "",
+                    "name_cn": "",
+                    "air_date": "",
+                    "desc": "",
+                    "duration_seconds": 0,
+                    "ep": 7,
+                    "sort": 19,
+                    "type": 0,
+                    "__dataclass__": "Episode"
+                },
+                {
+                    "id": 1792342,
+                    "name": "",
+                    "name_cn": "",
+                    "air_date": "",
+                    "desc": "",
+                    "duration_seconds": 0,
+                    "ep": 8,
+                    "sort": 20,
+                    "type": 0,
+                    "__dataclass__": "Episode"
+                },
+                {
+                    "id": 1792343,
+                    "name": "",
+                    "name_cn": "",
+                    "air_date": "",
+                    "desc": "",
+                    "duration_seconds": 0,
+                    "ep": 9,
+                    "sort": 21,
+                    "type": 0,
+                    "__dataclass__": "Episode"
+                },
+                {
+                    "id": 1792344,
+                    "name": "",
+                    "name_cn": "",
+                    "air_date": "",
+                    "desc": "",
+                    "duration_seconds": 0,
+                    "ep": 10,
+                    "sort": 22,
+                    "type": 0,
+                    "__dataclass__": "Episode"
+                },
+                {
+                    "id": 1792345,
+                    "name": "",
+                    "name_cn": "",
+                    "air_date": "",
+                    "desc": "",
+                    "duration_seconds": 0,
+                    "ep": 11,
+                    "sort": 23,
+                    "type": 0,
+                    "__dataclass__": "Episode"
+                },
+                {
+                    "id": 1792346,
+                    "name": "",
+                    "name_cn": "",
+                    "air_date": "",
+                    "desc": "",
+                    "duration_seconds": 0,
+                    "ep": 12,
+                    "sort": 24,
+                    "type": 0,
+                    "__dataclass__": "Episode"
+                }
+            ],
             "__dataclass__": "ANiMeData"
         },
         "user_status": {
