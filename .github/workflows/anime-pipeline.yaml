@@ -145,8 +145,8 @@ jobs:
           # 改动卷进 bot 提交; 推送时被 GitHub 以 "refusing to allow a GitHub App to create or
           # update workflow ... without workflows permission" 拒绝, 整条 data 流失败.
           git add -A -- data/
-          # data 流永不包含 data/labels/ (标注流专属)
-          git reset -q -- data/labels 2>/dev/null || true
+          # data 流永不包含 data/labels/ (标注流专属) 与 data/bili-watch/ (观看确认流专属)
+          git reset -q -- data/labels data/bili-watch 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "📭 没有数据变化"
@@ -207,14 +207,14 @@ jobs:
           echo "url=${PR_URL}" >> "$GITHUB_OUTPUT"
           echo "✅ PR: ${PR_URL}"
 
-      - name: 🛡️ 检查 (PR 不含 data/labels/, JSON 合法)
+      - name: 🛡️ 检查 (PR 不含 data/labels/ 与 data/bili-watch/, JSON 合法)
         if: steps.changes.outputs.changed == 'true'
         env:
           BASE_SHA: ${{ steps.base.outputs.sha }}
         run: |
           CHANGED=$(git diff --name-only "${BASE_SHA}" HEAD)
-          if echo "${CHANGED}" | grep -q '^data/labels/'; then
-            echo "::error::flow:data PR 不允许包含 data/labels/ 改动"
+          if echo "${CHANGED}" | grep -qE '^data/(labels|bili-watch)/'; then
+            echo "::error::flow:data PR 不允许包含 data/labels/ 或 data/bili-watch/ 改动"
             exit 1
           fi
           for f in $(echo "${CHANGED}" | grep '\.json$' || true); do

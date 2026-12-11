@@ -1,0 +1,54 @@
+name: "[LoLi-ANiMe]: B 站观看确认 (写 bgm 看过)"
+
+# 确认 Issue 由 HX-Workflows 开 (label flow:bili-watch, 格式见 HengXin666/HX-Workflows#18)
+# 用户勾好后给 Issue 打 state:待合入: 勾选的集写成 bgm.tv 看过, 留档 data/bili-watch/<issue>.json 经 bot PR 合入, 关闭 Issue
+# 失败时评论报错并摘掉 state:待合入, Issue 保持开启, 不留档; 重新打 label 即重试, bgm 只写还没看过的集
+# 独立成文件: 标注流的 workflow_run 下游 (label-cdn-bump) 不会因本流完成而触发
+# 只 checkout main 上的脚本; 写操作用 GITHUB_TOKEN, 不再触发其它工作流; 30 天过期在 anime-label-expire.yaml
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: anime-bili-watch-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  confirm:
+    name: 写入 bgm 并留档
+    # 写权限在脚本里按 collaborators/{sender}/permission 判定 (triage 也能打 label)
+    if: >-
+      github.event.label.name == 'state:待合入' &&
+      github.event.issue.state == 'open' &&
+      contains(github.event.issue.labels.*.name, 'flow:bili-watch') &&
+      github.event.sender.type != 'Bot'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: ✅ 写 bgm 看过, 留档, 关闭
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BGM_TOKEN: ${{ secrets.BGM_TOKEN }}
+          BGM_USERNAME: ${{ secrets.BGM_USERNAME }}
+          BILI_WATCH_SENDER: ${{ github.event.sender.login }}
+          LABEL_REPORT: bili-watch-report.json
+        run: python3 scripts/bili-watch/bili_watch.py confirm --issue "${{ github.event.issue.number }}"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        continue-on-error: true
+        with:
+          name: bili-watch-report
+          path: bili-watch-report.json
+          if-no-files-found: warn
+          retention-days: 7
