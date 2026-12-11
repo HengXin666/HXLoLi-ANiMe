@@ -32,11 +32,21 @@ jobs:
           LABEL_REPORT: label-expire-report.json
         run: python3 scripts/label-flow.py expire
 
+      # B 站观看确认 Issue (flow:bili-watch) 满 30 天未确认: 评论并关闭, 不写 bgm
+      - name: ⌛ 关闭过期的 B 站观看确认 Issue
+        if: ${{ !cancelled() }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          LABEL_REPORT: bili-watch-expire-report.json
+        run: python3 scripts/bili-watch/bili_watch.py expire
+
       - uses: actions/upload-artifact@v4
         if: always()
         continue-on-error: true
         with:
           name: label-expire-report
-          path: label-expire-report.json
+          path: |
+            label-expire-report.json
+            bili-watch-expire-report.json
           if-no-files-found: warn
           retention-days: 7
