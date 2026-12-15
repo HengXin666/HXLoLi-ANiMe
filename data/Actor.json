@@ -12101,5 +12101,26 @@
         "short_summary": "日本の男性声優。福岡県久留米市出身。Ability Soul Pro準所属、EARLY WING準所属を経て、EARLY WING所属。\r\n特技はバドミントン。声優になる以前は福岡県の企業でシステムエンジニアとして働いていた。\r\n名前の由来は出身地に溢れる広大な自然にちなむ。\r\nマイブームはインターネットショッピング。洋服や日用品などを買っている。\r\n好きな食べ物は納豆。苦手な食べ物はイクラである。\r\nテレビアニメ『迷家-マヨイガ-』にて初主演を果たす。",
         "image_url": "https://lain.bgm.tv/pic/crt/l/93/ab/19651_prsn_bqMz1.jpg",
         "__dataclass__": "Actor"
+    },
+    {
+        "id": 66597,
+        "name": "善養寺恭平",
+        "short_summary": "出身地：群馬県\r\n方言：群馬弁\r\n趣味・特技：ゲーム、PC用品巡り・スキー、音楽ゲーム、高速タイピング",
+        "image_url": "https://lain.bgm.tv/pic/crt/l/86/f8/66597_prsn_qg9Nl.jpg",
+        "__dataclass__": "Actor"
+    },
+    {
+        "id": 94186,
+        "name": "山本趣宇",
+        "short_summary": "",
+        "image_url": "https://lain.bgm.tv/pic/crt/l/a7/11/94186_prsn_tW545.jpg",
+        "__dataclass__": "Actor"
+    },
+    {
+        "id": 43919,
+        "name": "川島慶嗣",
+        "short_summary": "",
+        "image_url": "https://lain.bgm.tv/pic/crt/l/66/66/43919_prsn_99Mot.jpg",
+        "__dataclass__": "Actor"
     }
 ]
