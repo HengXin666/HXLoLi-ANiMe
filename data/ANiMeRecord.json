@@ -222048,9 +222048,9 @@
                     "id": 715566,
                     "name": "TVアニメ『きみが死ぬまで恋をしたい』公式設定資料集",
                     "name_cn": "",
-                    "relation": "书籍",
+                    "relation": "其他",
                     "type": 1,
-                    "image_url": "",
+                    "image_url": "https://lain.bgm.tv/pic/cover/l/b0/74/715566_05995.jpg",
                     "__dataclass__": "Relation"
                 },
                 {
