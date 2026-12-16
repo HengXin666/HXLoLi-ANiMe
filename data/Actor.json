@@ -12122,5 +12122,40 @@
         "short_summary": "",
         "image_url": "https://lain.bgm.tv/pic/crt/l/66/66/43919_prsn_99Mot.jpg",
         "__dataclass__": "Actor"
+    },
+    {
+        "id": 4698,
+        "name": "明坂聡美",
+        "short_summary": "明明是个贫乳，却经常接演巨乳角色，本人也多次吐槽。\r\n声优以外舞台女演员也在进行，活动也广泛。同时，常常把声音用作花茎甘蓝关联的作品。\r\n\r\n有绝对音感。\r\n爱好是猫，特技是一千米跑（15岁时），喜欢玩柏青哥，网络游戏和画画，喜欢东京事变（椎名林檎）的歌，喜欢吃梅干。\r\n经常被人以“贫乳”，“嫁不出去”来开玩笑，自己也自暴自弃地接受了如上设定（现在主持着名为明坂聡美のよめいり！（明坂聪美的新娘修行）的放送节目），目标是找个有钱的帅哥（或者只要有钱就好）嫁了。\r\n\r\n2026年5月4日，明坂聪美宣布结婚，对方是酒肉朋友（划掉）。",
+        "image_url": "https://lain.bgm.tv/pic/crt/l/44/ff/4698_prsn_K78E4.jpg?r=1503560197",
+        "__dataclass__": "Actor"
+    },
+    {
+        "id": 3932,
+        "name": "鈴木れい子",
+        "short_summary": "日本の女性声優。アーツビジョン所属。東京都出身。\r\n\r\n身長156cm。血液型はO型。星座はしし座。",
+        "image_url": "https://lain.bgm.tv/pic/crt/l/c5/6a/3932_seiyu_anidb.jpg",
+        "__dataclass__": "Actor"
+    },
+    {
+        "id": 16265,
+        "name": "大津愛理",
+        "short_summary": "日本の女性声優。リマックス所属。東京都出身。",
+        "image_url": "https://lain.bgm.tv/pic/crt/l/a3/ad/16265_prsn_ZVq96.jpg",
+        "__dataclass__": "Actor"
+    },
+    {
+        "id": 25719,
+        "name": "新田綾香",
+        "short_summary": "日本の女性声優。リマックス所属。千葉県出身。",
+        "image_url": "https://lain.bgm.tv/pic/crt/l/a0/f0/25719_prsn_n997F.jpg",
+        "__dataclass__": "Actor"
+    },
+    {
+        "id": 4100,
+        "name": "堀秀行",
+        "short_summary": "日本の声優、俳優、ナレーター。東京都世田谷区出身、静岡県御殿場市育ち。青二プロダクション所属。本名・旧芸名は堀 秀光（ほり ひでみつ）。",
+        "image_url": "https://lain.bgm.tv/pic/crt/l/a3/ec/4100_seiyu_anidb.jpg",
+        "__dataclass__": "Actor"
     }
 ]
