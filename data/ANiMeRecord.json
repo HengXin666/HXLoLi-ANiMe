@@ -243545,7 +243545,7 @@
             "name": "生徒会にも穴はある！",
             "name_cn": "学生会也有洞！",
             "short_summary": "文学少年水之江梅理科成绩极差，面临留级危机，被迫加入学生会挽救学分。怎知藤成学园的学生会毫不正常，聚集了纯情闷骚的会长、毒舌学长、腹黑会计与不幸庶务等各路奇葩。在这些怪咖成员的环绕下，阿梅随即展开了一段充满青春骚动、爆笑且色彩缤纷的欢乐校园",
-            "score": 7.8,
+            "score": 7.9,
             "image_url": "https://lain.bgm.tv/pic/cover/l/17/c7/554779_oPitO.jpg",
             "eps": 12,
             "date": "2026-10-03",
@@ -244982,7 +244982,9 @@
                     "name": "剛鬼雪",
                     "relation": "配角",
                     "image_url": "https://lain.bgm.tv/pic/crt/l/63/5d/160285_crt_rj5b5.jpg",
-                    "actor_ids": [],
+                    "actor_ids": [
+                        10601
+                    ],
                     "name_cn": "刚鬼雪",
                     "summary": "高等部3年生。寿子の友達。元柔道部エース。",
                     "birth_year": null,
@@ -245027,7 +245029,9 @@
                     "name": "川尻愛菜",
                     "relation": "配角",
                     "image_url": "https://lain.bgm.tv/pic/crt/l/f2/27/160286_crt_4q97Q.jpg",
-                    "actor_ids": [],
+                    "actor_ids": [
+                        32638
+                    ],
                     "name_cn": "川尻爱菜",
                     "summary": "高等部3年生。寿子の友達。元ソフトテニス部。",
                     "birth_year": null,
@@ -245070,7 +245074,7 @@
                 {
                     "id": 215462,
                     "name": "楢井詠子",
-                    "relation": "配角",
+                    "relation": "闲角",
                     "image_url": "https://lain.bgm.tv/pic/crt/l/fd/08/215462_crt_k5gt2.jpg",
                     "actor_ids": [],
                     "name_cn": "楢井咏子",
@@ -245319,7 +245323,7 @@
                 {
                     "id": 228828,
                     "name": "田中萌",
-                    "relation": "配角",
+                    "relation": "闲角",
                     "image_url": "https://lain.bgm.tv/pic/crt/l/cb/53/228828_crt_VnZDG.jpg",
                     "actor_ids": [
                         5089
@@ -245410,7 +245414,7 @@
                 {
                     "id": 229621,
                     "name": "鬼井桃",
-                    "relation": "配角",
+                    "relation": "闲角",
                     "image_url": "https://lain.bgm.tv/pic/crt/l/e4/f8/229621_crt_e52MC.jpg",
                     "actor_ids": [
                         4899
@@ -245561,6 +245565,16 @@
                         {
                             "key": "性别",
                             "value": "男",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "178cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "72kg",
                             "__dataclass__": "KeyValue"
                         }
                     ],
@@ -245740,7 +245754,7 @@
                 },
                 {
                     "id": 1738546,
-                    "name": "",
+                    "name": "おかえり！",
                     "name_cn": "",
                     "air_date": "2026-12-26",
                     "desc": "",
