@@ -12157,5 +12157,12 @@
         "short_summary": "日本の声優、俳優、ナレーター。東京都世田谷区出身、静岡県御殿場市育ち。青二プロダクション所属。本名・旧芸名は堀 秀光（ほり ひでみつ）。",
         "image_url": "https://lain.bgm.tv/pic/crt/l/a3/ec/4100_seiyu_anidb.jpg",
         "__dataclass__": "Actor"
+    },
+    {
+        "id": 83760,
+        "name": "君成田晃佑",
+        "short_summary": "君成田 晃佑（きみなりた こうすけ、10月14日 - ）は、日本の男性声優。岩手県出身。アイムエンタープライズ所属。",
+        "image_url": "https://lain.bgm.tv/pic/crt/l/0e/f6/83760_prsn_uPuU7.jpg",
+        "__dataclass__": "Actor"
     }
 ]
