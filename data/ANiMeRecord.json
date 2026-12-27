@@ -240049,7 +240049,7 @@
             "name": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
             "name_cn": "乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
             "short_summary": "「我曾希望在战斗中死去」\r\n过去成功弑神的大英雄在临死之际，梦想着能遇见强大到足以杀死自己的对手。\r\n然而，等待着他的却是转生为娇弱贵族千金的命运！？\r\n成为美丽娇弱的千金——倪亚·利斯顿的她，在这第二人生中依旧追求着强者，快乐地沉浸于战斗",
-            "score": 6.8,
+            "score": 6.7,
             "image_url": "https://lain.bgm.tv/pic/cover/l/c6/8d/624085_eee51.jpg",
             "eps": 25,
             "date": "2026-10-06",
@@ -241621,7 +241621,7 @@
             "name": "とある暗部の少女共棲",
             "name_cn": "某暗部的少女共栖",
             "short_summary": "位于东京西部的巨大「学园都市」。\r\n在这座人口多达230万，其中约八成都是学生的城市，实施着为开发超能力而设计的特殊课程，学生们的能力从「无能力（Level 0）」到「超能力（Level 5）」，被划分为六个等级。\r\n这是个拥有远远超越世间",
-            "score": 6.7,
+            "score": 6.6,
             "image_url": "https://lain.bgm.tv/pic/cover/l/1c/9b/537738_6rr67.jpg",
             "eps": 11,
             "date": "2026-10-09",
@@ -243729,7 +243729,7 @@
             "name": "生徒会にも穴はある！",
             "name_cn": "学生会也有洞！",
             "short_summary": "文学少年水之江梅理科成绩极差，面临留级危机，被迫加入学生会挽救学分。怎知藤成学园的学生会毫不正常，聚集了纯情闷骚的会长、毒舌学长、腹黑会计与不幸庶务等各路奇葩。在这些怪咖成员的环绕下，阿梅随即展开了一段充满青春骚动、爆笑且色彩缤纷的欢乐校园",
-            "score": 7.9,
+            "score": 7.8,
             "image_url": "https://lain.bgm.tv/pic/cover/l/17/c7/554779_oPitO.jpg",
             "eps": 12,
             "date": "2026-10-03",
@@ -244212,6 +244212,51 @@
                     "__dataclass__": "Character"
                 },
                 {
+                    "id": 160260,
+                    "name": "萩生虎丸",
+                    "relation": "闲角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/49/47/160260_crt_7zbKD.jpg?r=1719680018",
+                    "actor_ids": [],
+                    "name_cn": "萩生虎丸",
+                    "summary": "中等部3年生。不良。",
+                    "birth_year": null,
+                    "birth_month": 8,
+                    "birth_day": 7,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "萩生虎丸",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "性别",
+                            "value": "女",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "8月7日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "B",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "171cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "59.3kg",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
                     "id": 160261,
                     "name": "寝子下英里依",
                     "relation": "配角",
@@ -244300,6 +244345,51 @@
                         {
                             "key": "体重",
                             "value": "53.5kg",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
+                    "id": 160263,
+                    "name": "有山智子",
+                    "relation": "闲角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/71/ed/160263_crt_GGdXV.jpg?r=1719680598",
+                    "actor_ids": [],
+                    "name_cn": "有山智子",
+                    "summary": "藤成学園地学教諭",
+                    "birth_year": null,
+                    "birth_month": 7,
+                    "birth_day": 20,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "有山智子",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "性别",
+                            "value": "女",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "7月20日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "A",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "157cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "57.1kg",
                             "__dataclass__": "KeyValue"
                         }
                     ],
@@ -244974,6 +245064,96 @@
                     "__dataclass__": "Character"
                 },
                 {
+                    "id": 160278,
+                    "name": "岩村エミ",
+                    "relation": "闲角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/1c/3d/160278_crt_Z9vYi.jpg",
+                    "actor_ids": [],
+                    "name_cn": "岩村惠美",
+                    "summary": "中等部2年生。不良。",
+                    "birth_year": null,
+                    "birth_month": 9,
+                    "birth_day": 10,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "岩村惠美",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "性别",
+                            "value": "女",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "9月10日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "B",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "158.2cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "48.8kg",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
+                    "id": 160279,
+                    "name": "井上純子",
+                    "relation": "闲角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/0c/7d/160279_crt_ZW2T2.jpg",
+                    "actor_ids": [],
+                    "name_cn": "井上纯子",
+                    "summary": "中等部2年生。不良。",
+                    "birth_year": null,
+                    "birth_month": 1,
+                    "birth_day": 25,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "井上纯子",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "性别",
+                            "value": "女",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "1月25日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "A",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "160.2cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "51.7kg",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
                     "id": 160280,
                     "name": "照井来理栖",
                     "relation": "配角",
@@ -245303,6 +245483,231 @@
                     "__dataclass__": "Character"
                 },
                 {
+                    "id": 160289,
+                    "name": "現王園雄記路",
+                    "relation": "闲角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/49/f4/160289_crt_UTQzK.jpg",
+                    "actor_ids": [],
+                    "name_cn": "现王园雄记路",
+                    "summary": "中等部3年生。ホスト部に所属。",
+                    "birth_year": null,
+                    "birth_month": 9,
+                    "birth_day": 2,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "现王园雄记路",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "性别",
+                            "value": "女",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "9月2日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "A",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "168cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "56.8kg",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
+                    "id": 160290,
+                    "name": "乙黒紗姫",
+                    "relation": "闲角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/65/6b/160290_crt_LooLO.jpg",
+                    "actor_ids": [],
+                    "name_cn": "乙黑纱姫",
+                    "summary": "中等部2年生。",
+                    "birth_year": null,
+                    "birth_month": 4,
+                    "birth_day": 1,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "乙黑纱姫",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "性别",
+                            "value": "女",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "4月1日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "B",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "148cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "35.5kg",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
+                    "id": 160291,
+                    "name": "汐見紫緒",
+                    "relation": "闲角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/94/ed/160291_crt_SIImM.jpg?r=1721308348",
+                    "actor_ids": [],
+                    "name_cn": "汐见紫绪",
+                    "summary": "裏カジノ部に所属。",
+                    "birth_year": null,
+                    "birth_month": 6,
+                    "birth_day": 3,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "汐见紫绪",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "性别",
+                            "value": "女",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "6月3日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "A",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "162cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "46.2kg",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
+                    "id": 160292,
+                    "name": "経田莢",
+                    "relation": "闲角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/d1/ec/160292_crt_aZghw.jpg",
+                    "actor_ids": [],
+                    "name_cn": "经田荚",
+                    "summary": "裏カジノ部に所属。",
+                    "birth_year": null,
+                    "birth_month": 10,
+                    "birth_day": 30,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "经田荚",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "性别",
+                            "value": "男",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "10月30日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "A",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "173cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "85kg",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
+                    "id": 160293,
+                    "name": "文珠紋",
+                    "relation": "闲角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/5b/e7/160293_crt_51kD3.jpg?r=1724557697",
+                    "actor_ids": [],
+                    "name_cn": "文珠纹",
+                    "summary": "高等部1年生。図書委員。",
+                    "birth_year": null,
+                    "birth_month": 10,
+                    "birth_day": 11,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "文珠纹",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "性别",
+                            "value": "男",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "10月11日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "A",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "165cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "52.7kg",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
                     "id": 215462,
                     "name": "楢井詠子",
                     "relation": "闲角",
@@ -245430,6 +245835,7 @@
                     "image_url": "",
                     "actor_ids": [
                         5089,
+                        13858,
                         16390,
                         19650,
                         19651,
@@ -245440,6 +245846,7 @@
                         32083,
                         32513,
                         33095,
+                        33487,
                         33987,
                         34714,
                         38429,
@@ -245451,8 +245858,10 @@
                         46812,
                         50062,
                         50064,
+                        51879,
                         55736,
                         62333,
+                        64210,
                         65988,
                         66597,
                         66626,
@@ -245474,7 +245883,7 @@
                         106099
                     ],
                     "name_cn": "参与配音 (学生会也有洞)",
-                    "summary": "EP1\t\r\n水泳部員　　　　　仲田ありさ\r\nボディビル部員　　中村大志、下鶴直幸\t\r\n不良　　　　　　　大槻丈一郎\t\r\n校内アナウンス　　坂巻学\r\n\r\nEP2\r\n生徒　　　　　　　青木巽、松永千弦(未关联)、倉持航介、仲田ありさ\r\n\r\nEP4\r\n野球部員　　　　　山口翔平、新堂陽斗\r\n野球部員たち　　　濱健人、秋山泰聖、福島聖也\r\n女子　　　　　　　東城咲耶子、粂ゆうな、渡瀬結月\r\n\r\nEP5\r\n女子生徒　　　　　綾坂晴名\t\r\nヤンキー　　　　　喜多田悠、池添朋文\r\n\r\nEP6\r\n車掌　　　　　　　畠山一哉\r\n生徒　　　　　　　中川華緒、星河希、折原くるみ、花咲心優、藤村花音、山口翔平\r\n\r\nEP7\r\n野球部員　　　　　佐藤正幸、渡邊秀哉、伊月登宇聖、宝田直人\r\n\r\nEP8\r\n男性　　　　　　　浅野良介\r\n生徒　　　　　　　前田誠二、渡瀬結月、橘内良平、野田航矢、大桃陽介\r\n\r\nEP11\r\n店員　　　　　　　池添朋文",
+                    "summary": "EP1\t\r\n水泳部員　　　　　仲田ありさ\r\nボディビル部員　　中村大志、下鶴直幸\t\r\n不良　　　　　　　大槻丈一郎\t\r\n校内アナウンス　　坂巻学\r\n\r\nEP2\r\n生徒　　　　　　　青木巽、松永千弦(未关联)、倉持航介、仲田ありさ\r\n\r\nEP4\r\n野球部員　　　　　山口翔平、新堂陽斗\r\n野球部員たち　　　濱健人、秋山泰聖、福島聖也\r\n女子　　　　　　　東城咲耶子、粂ゆうな、渡瀬結月\r\n\r\nEP5\r\n女子生徒　　　　　綾坂晴名\t\r\nヤンキー　　　　　喜多田悠、池添朋文\r\n\r\nEP6\r\n車掌　　　　　　　畠山一哉\r\n生徒　　　　　　　中川華緒、星河希、折原くるみ、花咲心優、藤村花音、山口翔平\r\n\r\nEP7\r\n野球部員　　　　　佐藤正幸、渡邊秀哉、伊月登宇聖、宝田直人\r\n\r\nEP8\r\n男性　　　　　　　浅野良介\r\n生徒　　　　　　　前田誠二、渡瀬結月、橘内良平、野田航矢、大桃陽介\r\n\r\nEP9\r\n生徒　　　　　　　野田航矢、大桃陽介、八木沼凌、星谷美緒、小坂井祐莉絵、山田麻莉奈、酒井広大\r\n輩　　　　　　　　喜多田悠、阿部太樹\r\n\r\nEP10\r\n店員　　　　　　　山本趣宇、岡本幸輔\r\n生徒　　　　　　　善養寺恭平、高野大河\r\n\r\nEP11\r\n店員　　　　　　　池添朋文\r\n\r\nEP12\r\n不良　　　　　　　柴田あいばん、下鶴直幸、岩崎諒太、野田航矢\r\n釣り人　　　　　　住永侑太、畠山一哉、室元気",
                     "birth_year": null,
                     "birth_month": null,
                     "birth_day": null,
@@ -245552,6 +245961,51 @@
                     "__dataclass__": "Character"
                 },
                 {
+                    "id": 228820,
+                    "name": "狩間忠泰",
+                    "relation": "闲角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/59/c8/228820_crt_02A8m.jpg",
+                    "actor_ids": [],
+                    "name_cn": "狩间忠泰",
+                    "summary": "",
+                    "birth_year": null,
+                    "birth_month": 3,
+                    "birth_day": 23,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "狩间忠泰",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "性别",
+                            "value": "男",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "3月23日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "A",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "182.4cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "79.6kg",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
                     "id": 228828,
                     "name": "田中萌",
                     "relation": "闲角",
@@ -245600,21 +246054,46 @@
                 },
                 {
                     "id": 228848,
-                    "name": "壮年教師",
+                    "name": "古田磐",
                     "relation": "闲角",
                     "image_url": "https://lain.bgm.tv/pic/crt/l/12/5d/228848_crt_22F22.jpg",
                     "actor_ids": [
                         58154
                     ],
-                    "name_cn": "",
+                    "name_cn": "古田磐",
                     "summary": "",
                     "birth_year": null,
-                    "birth_month": null,
-                    "birth_day": null,
+                    "birth_month": 4,
+                    "birth_day": 13,
                     "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "古田磐",
+                            "__dataclass__": "KeyValue"
+                        },
                         {
                             "key": "性别",
                             "value": "男",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "生日",
+                            "value": "4月13日",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "血型",
+                            "value": "A",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "身高",
+                            "value": "171cm",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "体重",
+                            "value": "65kg",
                             "__dataclass__": "KeyValue"
                         }
                     ],
@@ -245947,6 +246426,31 @@
                         }
                     ],
                     "__dataclass__": "Character"
+                },
+                {
+                    "id": 231310,
+                    "name": "赤星明男",
+                    "relation": "闲角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/fa/da/231310_crt_WrXDR.jpg",
+                    "actor_ids": [],
+                    "name_cn": "赤星明男",
+                    "summary": "",
+                    "birth_year": null,
+                    "birth_month": null,
+                    "birth_day": null,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "赤星明男",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "性别",
+                            "value": "男",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
                 }
             ],
             "relations": [
@@ -246134,7 +246638,7 @@
                     "name": "おかえり！",
                     "name_cn": "欢迎回来！",
                     "air_date": "2026-12-26",
-                    "desc": "海を満喫し、賑やかなバーベキューを楽しむみんな。\r\nふと気づくと寿子の姿が見えない。\r\nそして梅が見つけたのは、ひとり寂しく洗い物をする寿子だった――。",
+                    "desc": "海を満喫し、賑やかなバーベキューを楽しむみんな。\r\nふと気づくと寿子の姿が見えない。\r\nそして梅が見つけたのは、ひとり寂しく洗い物をする寿子だった――。\r\n\r\n脚本：横谷 昌宏\r\n絵コンテ：森本 育郎、龍輪 直征\r\n演出：龍輪 直征\r\n総作画監督：今村 亮\r\n作画監督：こなみんぐ、沖 浅利、莫 育荣、林宇、サインこす、新海 良佑、岩崎 たいすけ、早坂 皐月、福島 達也、水上 ろんど、植田 和幸、湯藤 梲、Frank Okako、木下惠、Asakawa、小泉、謝 元、张毅成、ri-el、agurakugaki、虫几(广州纸鸮动画)、mockingbird(Studio MAGICPOT)",
                     "duration_seconds": 1420,
                     "ep": 12,
                     "sort": 12,
