@@ -12178,5 +12178,19 @@
         "short_summary": "",
         "image_url": "https://lain.bgm.tv/pic/crt/l/40/56/94107_prsn_H5G32.jpg",
         "__dataclass__": "Actor"
+    },
+    {
+        "id": 51879,
+        "name": "柴田あいばん",
+        "short_summary": "マニラ(フィリピン)出身\r\n趣味：ゲーム、スニーカー集め、ギター、読書\r\n特技：アコギ弾き語り、歌唱",
+        "image_url": "https://lain.bgm.tv/pic/crt/l/f9/12/51879_prsn_MUkkV.jpg",
+        "__dataclass__": "Actor"
+    },
+    {
+        "id": 64210,
+        "name": "住永侑太",
+        "short_summary": "日本の声優、俳優、モデル。長崎県出身。Rush Style準所属。",
+        "image_url": "https://lain.bgm.tv/pic/crt/l/61/1d/64210_prsn_R8SlS.jpg",
+        "__dataclass__": "Actor"
     }
 ]
