@@ -131796,7 +131796,7 @@
                     "id": 99238,
                     "name": "ヘル",
                     "relation": "配角",
-                    "image_url": "https://lain.bgm.tv/pic/crt/l/36/7d/99238_crt_pKKC7.jpg?r=1627864959",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/36/7d/99238_crt_xDb92.jpg",
                     "actor_ids": [
                         10503
                     ],
@@ -242748,6 +242748,36 @@
                         }
                     ],
                     "__dataclass__": "Character"
+                },
+                {
+                    "id": 231489,
+                    "name": "敵対アイテム",
+                    "relation": "闲角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/82/f0/231489_crt_a6QJ4.jpg",
+                    "actor_ids": [],
+                    "name_cn": "敌对道具",
+                    "summary": "是以女贞木小路枫为首的学园都市暗部组织。作中需和以麦野沉利为首的「ITEM」的区分时，会被称为敌对「ITEM」或「敌对ITEM」。\r\n\r\n成员\r\n女贞木小路枫（领导）\r\n井上拉斯佩齐亚\r\n鳄口锯刃\r\n花山过蜜\r\n\r\n背景\r\n有五个据点，在此之外还购买了退役的高级高速列车「夜鹰」，偷偷停在第十一学区的废弃列车隧道作为假据点，麦野沉利等人曾被此欺骗。真实基地是在麦野等人所在的Fifteen Bells基地的楼下一层，方便监听麦野。",
+                    "birth_year": null,
+                    "birth_month": null,
+                    "birth_day": null,
+                    "tags": [
+                        {
+                            "key": "简体中文名",
+                            "value": "敌对道具",
+                            "__dataclass__": "KeyValue"
+                        },
+                        {
+                            "key": "引用来源",
+                            "value": [
+                                {
+                                    "k": "魔法禁书目录中文维基",
+                                    "v": "https://toaru.huijiwiki.com/wiki/敌对ITEM"
+                                }
+                            ],
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
                 }
             ],
             "relations": [
@@ -280761,7 +280791,7 @@
             "name": "世界最高の暗殺者、異世界貴族に転生する Season 2",
             "name_cn": "世界顶尖的暗杀者转生为异世界贵族 第二季",
             "short_summary": "世界顶尖的暗杀者转生成暗杀贵族。\r\n他转生到剑与魔法的异世界，\r\n女神赋予他的任务是「暗杀勇者」。\r\n根据预言，勇者会在打倒魔王后失控，进而毁灭世界。\r\n没有任何战士能与无敌的勇者抗衡。\r\n能打倒勇者的，只有不经战斗便能杀死对手的专家──暗",
-            "score": 6.5,
+            "score": 6.6,
             "image_url": "https://lain.bgm.tv/pic/cover/l/0a/9d/456077_0Fzcd.jpg",
             "eps": 12,
             "date": "2027-01-13",
