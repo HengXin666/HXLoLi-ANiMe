@@ -241431,6 +241431,24 @@
                     "type": 2,
                     "image_url": "https://lain.bgm.tv/pic/cover/l/43/67/716967_cp68P.jpg",
                     "__dataclass__": "Relation"
+                },
+                {
+                    "id": 742790,
+                    "name": "White Dawn",
+                    "name_cn": "",
+                    "relation": "片头曲",
+                    "type": 3,
+                    "image_url": "https://lain.bgm.tv/pic/cover/l/68/9c/742790_XjrdI.jpg",
+                    "__dataclass__": "Relation"
+                },
+                {
+                    "id": 742791,
+                    "name": "Crazy Love",
+                    "name_cn": "",
+                    "relation": "片尾曲",
+                    "type": 3,
+                    "image_url": "https://lain.bgm.tv/pic/cover/l/63/11/742791_Gsug0.jpg",
+                    "__dataclass__": "Relation"
                 }
             ],
             "episodes": [
