@@ -42786,7 +42786,7 @@
             "name": "SAKAMOTO DAYS 第2クール",
             "name_cn": "坂本日常 第2部分",
             "short_summary": "全ての悪党が恐れ、全ての殺し屋が憧れたその男は――ある日、恋をした!!\r\nコンビニで働く葵に一目ぼれした坂本は、あっさりと殺し屋を引退。\r\n結婚、娘の誕生を経て、のどかな街で個人商店を営む坂本は、\r\nかつての面影が無いほどに……太っていた!",
-            "score": 6.1,
+            "score": 6.2,
             "image_url": "https://lain.bgm.tv/pic/cover/l/04/95/524005_lSNqT.jpg",
             "eps": 11,
             "date": "2025-07-14",
@@ -240099,7 +240099,7 @@
             "name_cn": "乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
             "short_summary": "「我曾希望在战斗中死去」\r\n过去成功弑神的大英雄在临死之际，梦想着能遇见强大到足以杀死自己的对手。\r\n然而，等待着他的却是转生为娇弱贵族千金的命运！？\r\n成为美丽娇弱的千金——倪亚·利斯顿的她，在这第二人生中依旧追求着强者，快乐地沉浸于战斗",
             "score": 6.7,
-            "image_url": "https://lain.bgm.tv/pic/cover/l/c6/8d/624085_5dXDL.jpg",
+            "image_url": "https://lain.bgm.tv/pic/cover/l/c6/8d/624085_eee51.jpg",
             "eps": 25,
             "date": "2026-10-06",
             "summary": "「我曾希望在战斗中死去」\r\n过去成功弑神的大英雄在临死之际，梦想着能遇见强大到足以杀死自己的对手。\r\n然而，等待着他的却是转生为娇弱贵族千金的命运！？\r\n成为美丽娇弱的千金——倪亚·利斯顿的她，在这第二人生中依旧追求着强者，快乐地沉浸于战斗之中！\r\n甚至在魔法影像的艺人活动与学院生活方面也大闹四方！？\r\n这就是日后被称呼为「乱世千金」的最强大小姐创下的华丽战斗纪录。\r\n\r\n\r\n\r\n[简介原文]\r\n「どうせなら、戦って死にたかった」\r\nかつて神殺しをも成し遂げた大英雄は、死の間際、自分を殺せるほど強い相手と出会うことを夢に見る。だが、待ち受けていたのは病弱な貴族令嬢への転生だった！？\r\n美しくも病弱な令嬢ニア・リストンとなった彼女は、第二の人生でも強者を求めて楽しく戦いに身を投じてゆく！さらに、魔法映像（マジックビジョン）のタレント活動でも学院生活でも大暴れ！？\r\nこれは、いずれ「凶乱令嬢」と呼ばれる最強お嬢様の華麗なる戦いの記録。",
@@ -241380,6 +241380,46 @@
                         {
                             "key": "性别",
                             "value": "男",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
+                    "id": 231766,
+                    "name": "コック",
+                    "relation": "闲角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/7d/b5/231766_crt_ZJwQX.jpg",
+                    "actor_ids": [],
+                    "name_cn": "",
+                    "summary": "",
+                    "birth_year": null,
+                    "birth_month": null,
+                    "birth_day": null,
+                    "tags": [
+                        {
+                            "key": "性别",
+                            "value": "男",
+                            "__dataclass__": "KeyValue"
+                        }
+                    ],
+                    "__dataclass__": "Character"
+                },
+                {
+                    "id": 231767,
+                    "name": "メイド",
+                    "relation": "闲角",
+                    "image_url": "https://lain.bgm.tv/pic/crt/l/e3/0b/231767_crt_y6G03.jpg",
+                    "actor_ids": [],
+                    "name_cn": "",
+                    "summary": "",
+                    "birth_year": null,
+                    "birth_month": null,
+                    "birth_day": null,
+                    "tags": [
+                        {
+                            "key": "性别",
+                            "value": "女",
                             "__dataclass__": "KeyValue"
                         }
                     ],
